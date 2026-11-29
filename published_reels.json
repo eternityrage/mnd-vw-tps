@@ -4378,5 +4378,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-11-29T21:39:49.534647+00:00Z",
+    "page_id": "1334005973127654",
+    "page_name": "MindView Taps",
+    "video_file": "reel_mindview_pop_up_book_man_in_motorized_wheelchair_woman_supervillain_20261129_213946.mp4",
+    "family_id": 41,
+    "family_name": "Isometric Axonometric Cubes",
+    "mode": "pop_up_book",
+    "hero": "man_in_motorized_wheelchair",
+    "item": "woman_supervillain",
+    "title": "Perspective Shift: Stop When The 3D Object Fits! \ud83d\udef8",
+    "pinned_comment": "\ud83d\udcd0 OPTICAL PUZZLE: Pause at the exact moment of perspective alignment! Show us your score! \ud83d\udc47",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

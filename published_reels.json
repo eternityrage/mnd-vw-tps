@@ -5098,5 +5098,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-09T00:38:32.467861+00:00Z",
+    "page_id": "1334005973127654",
+    "page_name": "MindView Taps",
+    "video_file": "reel_mindview_whirlpool_drain_lobster_man_office_worker_20261209_003827.mp4",
+    "family_id": 16,
+    "family_name": "Liquid Waterfall Cascades",
+    "mode": "whirlpool_drain",
+    "hero": "lobster",
+    "item": "man_office_worker",
+    "title": "Perspective Shift: Stop When The 3D Object Fits! \ud83d\udef8",
+    "pinned_comment": "\ud83e\uddca 3D PERSPECTIVE CHECK: Did you catch the true isometric angle? Drop your screenshot below! \ud83d\udc47 #MindViewTaps",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

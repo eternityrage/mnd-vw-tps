@@ -5332,5 +5332,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-12T03:29:35.857027+00:00Z",
+    "page_id": "1334005973127654",
+    "page_name": "MindView Taps",
+    "video_file": "reel_mindview_dual_zoom_inverse_rhinoceros_orange_circle_20261212_032931.mp4",
+    "family_id": 37,
+    "family_name": "Optical Scale Pulses",
+    "mode": "dual_zoom_inverse",
+    "hero": "rhinoceros",
+    "item": "orange_circle",
+    "title": "Isometric Perception Test: Only High IQ Pass! \ud83d\udd2e",
+    "pinned_comment": "\ud83e\uddca 3D PERSPECTIVE CHECK: Did you catch the true isometric angle? Drop your screenshot below! \ud83d\udc47 #MindViewTaps",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

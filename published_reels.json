@@ -5350,5 +5350,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-12T07:02:08.249464+00:00Z",
+    "page_id": "1334005973127654",
+    "page_name": "MindView Taps",
+    "video_file": "reel_mindview_corner_squeeze_brain_shopping_cart_20261212_070203.mp4",
+    "family_id": 35,
+    "family_name": "Mechanical Box Vises",
+    "mode": "corner_squeeze",
+    "hero": "brain",
+    "item": "shopping_cart",
+    "title": "Perspective Shift: Stop When The 3D Object Fits! \ud83d\udef8",
+    "pinned_comment": "\ud83d\udcd0 OPTICAL PUZZLE: Pause at the exact moment of perspective alignment! Show us your score! \ud83d\udc47",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

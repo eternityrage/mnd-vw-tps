@@ -6844,5 +6844,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-28T14:25:28.477654+00:00Z",
+    "page_id": "1334005973127654",
+    "page_name": "MindView Taps",
+    "video_file": "reel_mindview_subway_surfer_lanes_soft_ice_cream_one_piece_swimsuit_20261228_142523.mp4",
+    "family_id": 49,
+    "family_name": "Subway Surfer Dash Tracks",
+    "mode": "subway_surfer_lanes",
+    "hero": "soft_ice_cream",
+    "item": "one_piece_swimsuit",
+    "title": "Perspective Shift: Stop When The 3D Object Fits! \ud83d\udef8",
+    "pinned_comment": "\ud83e\uddca 3D PERSPECTIVE CHECK: Did you catch the true isometric angle? Drop your screenshot below! \ud83d\udc47 #MindViewTaps",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
